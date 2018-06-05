@@ -140,7 +140,7 @@ vim package.json
   "license": "MIT",
   "readme": "README.md",
   "dependencies": {
-    "bitcore-lib-ulord": "^1.0.5",
+    "bitcore-lib-ulord": "^1.0.7",
     "bitcore-node-ulord": "^0.1.4",
     "insight-api-ulord": "^0.1.1",
     "insight-ui-ulord": "^0.1.1"
