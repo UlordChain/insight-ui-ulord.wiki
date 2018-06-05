@@ -142,7 +142,7 @@ vim package.json
   "dependencies": {
     #https://github.com/UlordChain/bitcore-lib-ulord
     "bitcore-lib-ulord": "^1.0.7", 
-     #https://github.com/UlordChain/bitcore-node-ulord
+    #https://github.com/UlordChain/bitcore-node-ulord
     "bitcore-node-ulord": "^0.1.4",
     #https://github.com/UlordChain/insight-api-ulord
     "insight-api-ulord": "^0.1.1", 
