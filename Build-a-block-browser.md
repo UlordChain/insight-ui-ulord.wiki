@@ -140,9 +140,13 @@ vim package.json
   "license": "MIT",
   "readme": "README.md",
   "dependencies": {
-    "bitcore-lib-ulord": "^1.0.7",
+    #https://github.com/UlordChain/bitcore-lib-ulord
+    "bitcore-lib-ulord": "^1.0.7", 
+     #https://github.com/UlordChain/bitcore-node-ulord
     "bitcore-node-ulord": "^0.1.4",
-    "insight-api-ulord": "^0.1.1",
+    #https://github.com/UlordChain/insight-api-ulord
+    "insight-api-ulord": "^0.1.1", 
+    #https://github.com/UlordChain/insight-ui-ulord
     "insight-ui-ulord": "^0.1.1"
   }
 }
