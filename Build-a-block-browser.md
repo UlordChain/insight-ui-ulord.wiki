@@ -140,14 +140,10 @@ vim package.json
   "license": "MIT",
   "readme": "README.md",
   "dependencies": {
-    #https://github.com/UlordChain/bitcore-lib-ulord
-    "bitcore-lib-ulord": "^1.0.7", 
-    #https://github.com/UlordChain/bitcore-node-ulord
-    "bitcore-node-ulord": "^0.1.4",
-    #https://github.com/UlordChain/insight-api-ulord
-    "insight-api-ulord": "^0.1.1", 
-    #https://github.com/UlordChain/insight-ui-ulord
-    "insight-ui-ulord": "^0.1.1"
+    "bitcore-lib-ulord": "^1.0.7", //https://github.com/UlordChain/bitcore-lib-ulord
+    "bitcore-node-ulord": "^0.1.4", //https://github.com/UlordChain/bitcore-node-ulord
+    "insight-api-ulord": "^0.1.1", //https://github.com/UlordChain/insight-api-ulord
+    "insight-ui-ulord": "^0.1.1" //https://github.com/UlordChain/insight-ui-ulord
   }
 }
 ```
@@ -155,21 +151,21 @@ vim package.json
 9. In the mynode directory, install the dependency library and generate the node_modules folder
 
 ```
-npm install
+npm install --unsafe-perm=true
 ```
 
 10. Go to mynode/node_modules/bitcore-lib-ulord and update the dependent library
 
 ```
 cd mynode/node_modules/bitcore-lib-ulord
-npm update
+npm update --unsafe-perm=true
 ```
 
 11. Go to mynode/node_modules/bitcore-node-ulord , update the dependent library
 
 ```
 cd mynode/node_modules/bitcore-node-ulord
-npm update
+npm update --unsafe-perm=true
 ```
 
 12. Go to mynode/node_modules/bitcore-node-ulord/bin , and compile the daemon
